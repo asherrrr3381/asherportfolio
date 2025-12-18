@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asher SALDINO - Web Developer Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio of Asher SALDINO, a passionate web developer specializing in modern web technologies and user experiences.">
+
+    <!-- SEO Keywords -->
+    <meta name="keywords"
+        content="Asher Saldino, Web Designer, UI Designer, Web Developer Portfolio, Frontend Developer, Philippines">
+    <meta name="author" content="Asher Saldino">
+
+    <!-- Open Graph for Social Media (Facebook/Messenger) -->
+    <meta property="og:title" content="Asher SALDINO - Web Developer Portfolio">
+    <meta property="og:description" content="Check out my web design projects and portfolio.">
+    <meta property="og:image" content="images/logo.jpg">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="Logo" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">HOME</a>
+                    <a href="#about" class="nav-link">ABOUT ME</a>
+                    <a href="#resume" class="nav-link">PROJECT</a>
+                    <a href="#contact" class="nav-link">CONTACT</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <p class="hero-greeting">Hello, My Name Is</p>
+                    <h1 class="hero-name">ASHER SALDINO</h1>
+                    <p class="hero-description">
+                        A junior UI designer eager to transform ideas into stunning interfaces.
+                        Constantly learning new design tools and trends while working on projects
+                        that challenge my creativity and push my design boundaries.
+                    </p>
+                    <a href="#contact" class="btn-primary">Contact me</a>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-image-bg"></div>
+                        <img src="images/pfp.jpg" alt="Jurgen Hideni Portrait" class="hero-image">
+                        <div class="code-symbol code-symbol-1">&lt;/&gt;</div>
+                        <div class="code-symbol code-symbol-2">{ }</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-bg"></div>
+                        <img src="images/pfp.jpg" alt="Professional Workspace" class="about-image">
+                        <div class="code-symbol code-symbol-3">&lt;/&gt;</div>
+                        <div class="code-symbol code-symbol-4">[ ]</div>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="section-label">
+                        <span class="arrow">▸</span>
+                        <span>About me</span>
+                    </div>
+                    <h2 class="section-title">Who Am I</h2>
+                    <p class="about-text">
+                        I am a passionate student UI Designer focused on creating beautiful, intuitive, and highly
+                        functional user experiences. With a strong foundation in design principles and modern interface
+                        tools, I combine creativity with a user-centric approach to build digital products that are both
+                        effective and enjoyable.
+                    </p>
+                    <p class="about-text">
+                        My journey in design began with a curiosity about how great interfaces work and how they impact
+                        users. Now, I am dedicated to mastering modern design systems and interaction patterns while
+                        staying true to fundamental best practices, ensuring every pixel serves a purpose.
+                    </p>
+                    <h3 class="skills-heading">My Skills</h3>
+                    <div class="skills-container">
+                        <div class="skill-card">
+                            <img src="images/html-icon.png" alt="HTML" class="skill-icon">
+                            <span class="skill-label">HTML</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="images/css-icon.png" alt="CSS" class="skill-icon">
+                            <span class="skill-label">CSS</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="images/javascript-icon.png" alt="JavaScript" class="skill-icon">
+                            <span class="skill-label">JavaScript</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="images/canva-icon.png" alt="Canva" class="skill-icon">
+                            <span class="skill-label">Canva</span>
+                        </div>
+                        <div class="skill-card">
+                            <img src="images/figma1.png" alt="Figma" class="skill-icon">
+                            <span class="skill-label">Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="resume">
+        <div class="container">
+            <div class="section-label">
+                <span class="arrow">▸</span>
+                <span>Portfolio</span>
+            </div>
+            <h2 class="section-title">My Projects</h2>
+            <div class="services-grid">
+                <div class="project-card" onclick="openProjectModal(0)">
+                    <div class="project-image">
+                        <img src="images/shoewebsite.png" alt="Project 1">
+
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">ShoeHub</h3>
+                        <p class="project-description">
+                            My first project - a shoe shopping site with product listings and interactive
+                            features
+                        </p>
+                        <button class="project-btn">Check Project</button>
+                    </div>
+                </div>
+                <div class="project-card" onclick="openProjectModal(1)">
+                    <div class="project-image">
+                        <img src="images/figmaproj.png" alt="Project 2">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Figma</h3>
+                        <p class="project-description">
+                            My second project - a Figma design prototype showcasing my UI/UX design skills and
+                            creativity.
+                        </p>
+                        <button class="project-btn">Check Project</button>
+                    </div>
+                </div>
+                <div class="project-card" onclick="openProjectModal(2)">
+                    <div class="project-image">
+                        <img src="images/mylifecare.png" alt="Project 3">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MyLifeCare</h3>
+                        <p class="project-description">
+                            My third project - a health and wellness app with features for tracking daily activities and
+                            managing personal health data.
+                        </p>
+                        <button class="project-btn">Check Project</button>
+                    </div>
+                </div>
+                <div class="project-card" onclick="openProjectModal(3)">
+                    <div class="project-image">
+                        <img src="images/javaimage.jpg" alt="Project 4">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MyJavaCodes</h3>
+                        <p class="project-description">
+                            My fourth project - it is a java codes that i created during my first year days.
+                        </p>
+                        <button class="project-btn">Check Project</button>
+                    </div>
+                </div>
+                <div class="project-card" onclick="openProjectModal(4)">
+                    <div class="project-image">
+                        <img src="images/ubuntu.jpg" alt="Project 5">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Ubuntu</h3>
+                        <p class="project-description">
+                            My fifth project -ubuntu installation project
+                        </p>
+                        <button class="project-btn">Check Project</button>
+                    </div>
+                </div>
+                <div class="project-card" onclick="openProjectModal(5)">
+                    <div class="project-image">
+                        <img src="images/project6.png" alt="Project 6">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Project 6</h3>
+                        <p class="project-description">
+                            Description of your sixth project goes here.
+                        </p>
+                        <button class="project-btn">Check Project</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <button class="modal-nav modal-prev" onclick="changeProject(-1)">&#10094;</button>
+            <button class="modal-nav modal-next" onclick="changeProject(1)">&#10095;</button>
+            <img id="modalImage" class="modal-image" src="" alt="Project">
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-label">
+                <span class="arrow">▸</span>
+                <span>Contact</span>
+            </div>
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info-wrapper">
+                    <p class="contact-text">
+                        I'm currently looking for new opportunities. Whether you have a question or just want to say hi,
+                        I'll try my best to get back to you!
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon-wrapper">
+                                <!-- Email SVG Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg" class="contact-detail-icon" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4 class="contact-item-title">Email</h4>
+                                <a href="mailto:ashersaldino09@gmail.com"
+                                    class="contact-link">ashersaldino09@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon-wrapper">
+                                <!-- Phone SVG Icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg" class="contact-detail-icon" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </span>
+                            <div>
+                                <h4 class="contact-item-title">Phone</h4>
+                                <a href="tel:+639308275250" class="contact-link">+639308275250</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links contact-socials">
+                        <a href="https://www.instagram.com/a1zensosuke_?igsh=d2xzOHVzZGlmZzVy" class="social-link"
+                            aria-label="Instagram">
+                            <img src="images/instagram-icon.png" alt="Instagram" class="social-icon-img">
+                        </a>
+                        <a href="https://www.facebook.com/asher.rehsa.88094" class="social-link" aria-label="Facebook">
+                            <img src="images/facebook-icon.png" alt="Facebook" class="social-icon-img">
+                        </a>
+                        <a href="https://github.com/asherrrr3381" class="social-link" aria-label="GitHub">
+                            <img src="images/github-icon.png" alt="GitHub" class="social-icon-img">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="Your Message"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary form-submit-btn">
+                            Send Message
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images/logo.jpg" alt="Logo" class="logo-img">
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/a1zensosuke_?igsh=d2xzOHVzZGlmZzVy" class="social-link"
+                        aria-label="Instagram">
+                        <img src="images/instagram-icon.png" alt="Instagram" class="social-icon-img">
+                    </a>
+                    <a href="https://www.facebook.com/asher.rehsa.88094" class="social-link" aria-label="Facebook">
+                        <img src="images/facebook-icon.png" alt="Facebook" class="social-icon-img">
+                    </a>
+                    <a href="https://github.com/asherrrr3381" class="social-link" aria-label="GitHub">
+                        <img src="images/github-icon.png" alt="GitHub" class="social-icon-img">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
